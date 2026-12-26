@@ -1,6 +1,6 @@
 # Intellectum Studio
 
-Бесплатная студия для создания 3D-игр на русском языке.
+#Бесплатная студия для создания 3D-игр на #русском языке.
 
 - Сайт: https://baldykovtema.github.io/Intellectum-Studio/
 - Попробовать в браузере: https://baldykovtema.github.io/Intellectum-Studio/play/
